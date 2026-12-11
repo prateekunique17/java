@@ -1,4 +1,3 @@
-package day1_java;
 
 public class jain {
 	public static void main(String[] args) {

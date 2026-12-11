@@ -1,4 +1,3 @@
-package day18_java;
 
 public class first extends Thread {
 	final String resorce1="India";

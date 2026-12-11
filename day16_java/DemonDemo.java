@@ -1,4 +1,3 @@
-package day16_java;
 
 public class DemonDemo {
 	public static void main(String[] args) {

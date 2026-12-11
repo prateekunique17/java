@@ -1,4 +1,3 @@
-package day24_java;
 
 public class Main {
 	static int sub(int a,int b) {

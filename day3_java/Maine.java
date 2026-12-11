@@ -1,4 +1,3 @@
-package day3_java;
 
 public class Maine {
 

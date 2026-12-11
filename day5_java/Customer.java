@@ -1,4 +1,3 @@
-package day5_java;
 
 public class Customer {
 	private String name;

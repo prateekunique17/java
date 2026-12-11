@@ -1,4 +1,3 @@
-package day8_java;
 import java.util.*;
 public class ATMApp {
 

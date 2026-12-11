@@ -1,4 +1,3 @@
-package day18_java;
 
 public class DeadLockDemo {
 

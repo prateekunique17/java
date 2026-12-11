@@ -1,4 +1,3 @@
-package day8_java;
 
 public class InsufficientFundsException extends RuntimeException {
 	InsufficientFundsException(String message) {

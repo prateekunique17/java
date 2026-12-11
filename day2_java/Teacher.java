@@ -1,4 +1,3 @@
-package day2_java;
 
 public class Teacher {
 	String name;

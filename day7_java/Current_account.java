@@ -1,4 +1,3 @@
-package day7_java;
 
 public class Current_account extends Account {
 	private  double overdraftlimit;

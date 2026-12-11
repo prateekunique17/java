@@ -1,4 +1,3 @@
-package day8_java;
 
 public class Account {
 	final private String id;

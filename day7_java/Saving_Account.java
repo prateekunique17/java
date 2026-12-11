@@ -1,4 +1,3 @@
-package day7_java;
 
 public class Saving_Account extends Account {
 	private double interest_rate;

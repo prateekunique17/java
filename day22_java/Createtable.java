@@ -1,4 +1,3 @@
-package day22_java;
 
 import java.sql.Connection;
 import java.sql.SQLException;

@@ -1,4 +1,3 @@
-package day24_java;
 
 public interface area {
 	

@@ -1,4 +1,3 @@
-package day15_java;
 
 public class Thread_practical implements Runnable{
 	

@@ -1,4 +1,3 @@
-package day10_java;
 
 public class employee implements Comparable<employee>{
 	private String name;

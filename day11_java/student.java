@@ -1,4 +1,3 @@
-package day11_java;
 
 public class student {
 	private int roll;

@@ -1,4 +1,3 @@
-package day6_java;
 import java.util.*;
 public class Bank {
 	private ArrayList<Account> accounts;

@@ -1,4 +1,3 @@
-package day16_java;
 
 public class race extends Thread{
 

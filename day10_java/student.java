@@ -1,4 +1,3 @@
-package day10_java;
 
 class student implements Comparable<student>{
 	private String name;

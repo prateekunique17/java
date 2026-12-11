@@ -1,4 +1,3 @@
-package day23_java;
 
 import java.sql.Connection;
 import java.sql.DriverManager;

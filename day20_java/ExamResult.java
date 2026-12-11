@@ -1,4 +1,3 @@
-package day20_java;
 
 public class ExamResult {
 	private int marks;

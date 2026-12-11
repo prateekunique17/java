@@ -1,4 +1,3 @@
-package day13_java;
 
 public class sleep extends Thread {
 	

@@ -1,4 +1,3 @@
-package day9_java;
 
 import java.util.*;
 public class list {

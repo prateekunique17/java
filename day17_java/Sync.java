@@ -1,4 +1,3 @@
-package day17_java;
 
 public class Sync {
 	public static void main(String[] args) throws InterruptedException  {

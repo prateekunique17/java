@@ -1,4 +1,3 @@
-package day4_java;
 
 public class Main {
 

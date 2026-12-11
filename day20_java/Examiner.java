@@ -1,4 +1,3 @@
-package day20_java;
 
 public class Examiner extends Thread{
 	ExamResult Result;

@@ -1,4 +1,3 @@
-package day17_java;
 
 public class Table {
 	

@@ -1,4 +1,3 @@
-package day6_java;
 
 public class Account {
 	private String accountno;

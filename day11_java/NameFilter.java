@@ -1,4 +1,3 @@
-package day11_java;
 
 import java.util.Comparator;
 public class NameFilter implements Comparator<student> {

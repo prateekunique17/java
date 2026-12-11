@@ -1,4 +1,3 @@
-package day26_java;
 
 import java.io.BufferedOutputStream;
 import java.io.FileNotFoundException;

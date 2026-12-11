@@ -1,4 +1,3 @@
-package day12_java;
 
 public class runable implements Runnable {
 	public void run() {

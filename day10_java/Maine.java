@@ -1,4 +1,3 @@
-package day10_java;
 import java.util.*;
 public class Maine {
 

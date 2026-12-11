@@ -1,4 +1,3 @@
-package day25_java;
 import java.util.*;
 
 public class Student {
