@@ -58,7 +58,7 @@ public class list {
         list.removeAll(list2);
         System.out.println("removeAll(): " + list);
 
-        /
+        
         list.add(20);
         list.add(25);
         list.add(35);
